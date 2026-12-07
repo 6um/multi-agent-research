@@ -1,0 +1,5 @@
+# __PREFIX__-plan
+
+1. Read workflow/collaboration.md and tasks/INDEX.md and match existing tasks. A new task takes the next number after the highest on disk and in the index; the Owner registers the unique ID. If only discussion is requested, give a draft in the conversation.
+2. In tasks/T-XXX-slug/, use spec.md, plan.md and execution.md from workflow/templates/; maintain existing files incrementally. Write goal, scope, source evidence, acceptance, dependencies and per-step verification. For research and experiments read workflow/research.md and workflow/experiments.md respectively.
+3. When independent research is needed, first freeze a neutral spec baseline per workflow/collaboration.md, write dispatch lists from workflow/templates/dispatch.md, then assign both sides same-origin independent worktrees, branches and draft paths. List options, risks, decision points and recommendations. Core changes wait for the user; keep the revision rationale. Update the index and deliver the plan and its first executable step.

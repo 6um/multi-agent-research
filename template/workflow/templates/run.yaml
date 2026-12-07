@@ -1,0 +1,44 @@
+# One per attempt, at experiments/E-XXX-slug/runs/RNNN/run.yaml
+experiment_id: null
+task_ids: []
+run_id: null
+kind: null  # smoke | formal | eval
+status: planned  # planned | queued | running | done | failed | excluded
+retry_of: null
+parent_run: null  # an eval run points to its training run
+# Code and protocol
+git_commit: null
+git_dirty: false  # formal runs are forbidden when true
+protocol_version: null
+lockfile: null  # e.g. uv.lock path and its commit
+# Data
+dataset_manifest: null
+split_version: null
+split_sha256: null
+# Model and inference
+model_revision: null
+processor_revision: null
+prompt_template: null  # path and version
+decoding: {}  # temperature, top_p, max_new_tokens, num_beams, ...
+seed: null
+effective_config: null
+# Evaluation
+eval_script: null  # path and commit
+output_parser: null  # structured-output parser path and commit
+predictions_uri: null
+predictions_sha256: null
+metrics_file: metrics.json
+# Environment and job
+command_file: command.sh
+environment_file: environment.txt
+hardware: null
+job_id: null
+resume_check: null  # command to query job status
+started_at: null
+ended_at: null
+duration_seconds: null
+log_uri: null
+checkpoint_uri: null
+artifacts: []
+failure_reason: null
+summary_file: summary.md

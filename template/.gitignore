@@ -1,0 +1,57 @@
+# Local system and tooling
+.DS_Store
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.cache/
+.venv/
+venv/
+.claude/settings.local.json
+.worktrees/
+# Per-worktree context checkpoint, never committed
+/TASK_STATE.md
+
+# Credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.*
+.aws/
+
+# Datasets, generated outputs and model weights
+/data/raw/
+/data/interim/
+/data/processed/
+/outputs/
+checkpoints/
+wandb/
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.onnx
+*.gguf
+pytorch_model*.bin
+*.log
+slurm-*.out
+
+# Common large arrays
+*.npy
+*.npz
+*.h5
+*.zarr
+
+# Optional: uncomment per domain, e.g. rasters and point clouds
+# *.[tT][iI][fF]
+# *.[tT][iI][fF][fF]
+# *.las
+# *.laz
+# !/thesis/figures/**/*.[tT][iI][fF]

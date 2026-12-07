@@ -1,0 +1,5 @@
+# __PREFIX__-start
+
+1. From the task ID and the user's instruction, identify the role: Owner, Reviewer or independent Researcher. For checks or rehearsals stay read-only throughout. A first-round independent researcher missing the task, assigned worktree or baseline asks the Owner for the dispatch list first. Other roles without a task ID locate it from STATUS.md and the task index, asking only if several targets are plausible.
+2. A first-round independent researcher verifies the assigned worktree, branch and dispatch baseline per workflow/collaboration.md and reads only the shared inputs. Other roles recover per RULES.md. Across worktrees, recover from the latest handoff entry in execution.md; rebuild the local checkpoint if it is stale. Verify git status -sb, branch, commit, uncommitted files, job status and artifacts. On conflict, preserve the workspace and investigate first.
+3. Report the goal, what is done, blockers, next step and scope of authorisation. Once designated as successor, update the Owner and continue the plan. If only a Backlog entry exists, switch to __PREFIX__-plan. Reviews and research work from their assigned files.
